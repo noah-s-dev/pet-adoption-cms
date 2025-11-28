@@ -1,0 +1,214 @@
+/**
+ * Admin Panel CSS
+ * Pet Adoption CMS
+ */
+
+/* Custom card styles */
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.card.shadow {
+    box-shadow: 0 0.15rem 1.75rem 0 rgba(58, 59, 69, 0.15) !important;
+}
+
+/* Border left styles for stat cards */
+.border-left-primary {
+    border-left: 0.25rem solid #4e73df !important;
+}
+
+.border-left-success {
+    border-left: 0.25rem solid #1cc88a !important;
+}
+
+.border-left-info {
+    border-left: 0.25rem solid #36b9cc !important;
+}
+
+.border-left-warning {
+    border-left: 0.25rem solid #f6c23e !important;
+}
+
+/* Text utilities */
+.text-xs {
+    font-size: 0.7rem;
+}
+
+.font-weight-bold {
+    font-weight: 700 !important;
+}
+
+.text-gray-800 {
+    color: #5a5c69 !important;
+}
+
+/* Button styles */
+.btn {
+    border-radius: 0.35rem;
+    font-weight: 400;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+    border-radius: 0.2rem;
+}
+
+/* Table styles */
+.table {
+    color: #858796;
+}
+
+.table th {
+    background-color: #f8f9fc;
+    border-top: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    color: #5a5c69;
+    padding: 1rem 0.75rem;
+}
+
+.table td {
+    padding: 0.75rem;
+    vertical-align: middle;
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(0, 0, 0, 0.025);
+}
+
+/* Form styles */
+.form-control {
+    border: 1px solid #d1d3e2;
+    border-radius: 0.35rem;
+    font-size: 0.875rem;
+    padding: 0.375rem 0.75rem;
+}
+
+.form-control:focus {
+    border-color: #bac8f3;
+    box-shadow: 0 0 0 0.2rem rgba(78, 115, 223, 0.25);
+}
+
+.form-label {
+    font-weight: 600;
+    color: #5a5c69;
+    margin-bottom: 0.5rem;
+}
+
+/* Badge styles */
+.badge {
+    font-weight: 600;
+    border-radius: 10rem;
+    padding: 0.25rem 0.6rem;
+}
+
+/* Alert styles */
+.alert {
+    border: none;
+    border-radius: 0.35rem;
+    font-size: 0.875rem;
+}
+
+/* Image styles */
+.img-thumbnail {
+    border: 1px solid #d1d3e2;
+    border-radius: 0.35rem;
+}
+
+/* Pagination styles */
+.pagination .page-link {
+    border: 1px solid #d1d3e2;
+    color: #5a5c69;
+    padding: 0.5rem 0.75rem;
+}
+
+.pagination .page-link:hover {
+    background-color: #eaecf4;
+    border-color: #d1d3e2;
+    color: #5a5c69;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #4e73df;
+    border-color: #4e73df;
+}
+
+/* File upload styles */
+.file-upload-wrapper {
+    position: relative;
+    overflow: hidden;
+    display: inline-block;
+}
+
+.file-upload-input {
+    position: absolute;
+    left: -9999px;
+}
+
+.file-upload-label {
+    cursor: pointer;
+    display: inline-block;
+    padding: 0.375rem 0.75rem;
+    background-color: #f8f9fc;
+    border: 1px solid #d1d3e2;
+    border-radius: 0.35rem;
+    color: #5a5c69;
+    transition: all 0.15s ease-in-out;
+}
+
+.file-upload-label:hover {
+    background-color: #eaecf4;
+    border-color: #bac8f3;
+}
+
+/* Photo preview styles */
+.photo-preview {
+    max-width: 200px;
+    max-height: 200px;
+    border-radius: 0.35rem;
+    border: 1px solid #d1d3e2;
+    object-fit: cover;
+}
+
+/* Loading spinner */
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1rem;
+    }
+    
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    .btn-group .btn {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+}
+
+/* Custom scrollbar for sidebar */
+.sidebar::-webkit-scrollbar {
+    width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
